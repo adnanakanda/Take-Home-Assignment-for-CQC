@@ -11,8 +11,8 @@ pipeline {
     parameters {
         choice(
             name: 'SUITE',
-            choices: ['api', 'unit', 'ui', 'all'],
-            description: 'Which NUnit category to run. Start with api, then try unit, then ui, then all.'
+            choices: ['all', 'api', 'unit', 'ui'],
+            description: 'Which NUnit category to run. "all" runs the complete suite; pick api/unit/ui for a focused run.'
         )
         string(
             name: 'BASE_URL',
@@ -109,6 +109,10 @@ pipeline {
                         includeProperties: false,
                         jdk: env.ALLURE_JDK,
                         reportBuildPolicy: 'ALWAYS',
+                        // Known-defect tests are Assert.Inconclusive, which Allure
+                        // reports as "broken". Keep the build result decided by
+                        // dotnet test instead of downgrading it to UNSTABLE.
+                        resultPolicy: 'LEAVE_AS_IS',
                         results: [[path: env.ALLURE_RESULTS]]
                     )
                 } else {

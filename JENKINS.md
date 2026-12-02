@@ -99,7 +99,7 @@ If Jenkins clones the repository from GitHub instead, this step is not needed.
 
 1. Click **Build with Parameters**.
 2. Start with:
-   - `SUITE` = `api`
+   - `SUITE` = `all`
    - `BASE_URL` = `http://localhost:3000`
    - `HEADLESS` = `true`
 3. Click **Build**.
@@ -140,6 +140,6 @@ The raw results and the NUnit TRX file are also archived under **Build Artifacts
 
 | Parameter | Default | Meaning |
 | :-- | :-- | :-- |
-| `SUITE` | `api` | NUnit category to run: `api`, `unit`, `ui` or `all`. |
+| `SUITE` | `all` | NUnit category to run: `all`, `api`, `unit` or `ui`. |
 | `BASE_URL` | `http://localhost:3000` | Juice Shop URL reachable from Jenkins. |
 | `HEADLESS` | `true` | Run Chrome headless. |
