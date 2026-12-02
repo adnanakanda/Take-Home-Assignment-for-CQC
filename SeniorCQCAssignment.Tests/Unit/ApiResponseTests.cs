@@ -1,9 +1,11 @@
+using Allure.NUnit;
 using SeniorCQCAssignment.Framework.HTTP;
 using SeniorCQCAssignment.Tests.Constants;
 using SeniorCQCAssignment.Tests.TestData;
 
 namespace SeniorCQCAssignment.Tests.Unit;
 
+[AllureNUnit]
 public class ApiResponseTests
 {
     [TestCaseSource(typeof(HttpStatusCodeData), nameof(HttpStatusCodeData.StatusCodes))]

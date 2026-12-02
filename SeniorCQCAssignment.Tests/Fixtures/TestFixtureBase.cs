@@ -1,3 +1,4 @@
+using Allure.NUnit;
 using NUnit.Framework.Interfaces;
 using OpenQA.Selenium;
 using SeniorCQCAssignment.Automation.Models.Api.Requests;
@@ -9,6 +10,7 @@ using SeniorCQCAssignment.Framework.Logging;
 
 namespace SeniorCQCAssignment.Tests.Fixtures;
 
+[AllureNUnit]
 public abstract class TestFixtureBase
 {
     protected TestConfiguration Configuration { get; private set; } = null!;

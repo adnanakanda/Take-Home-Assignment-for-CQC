@@ -1,8 +1,10 @@
+using Allure.NUnit;
 using SeniorCQCAssignment.Framework.Configuration;
 using SeniorCQCAssignment.Tests.Constants;
 
 namespace SeniorCQCAssignment.Tests.Unit;
 
+[AllureNUnit]
 public class ConfigurationProviderTests
 {
     private const string EnvironmentVariable = "TestSettings__Environment";

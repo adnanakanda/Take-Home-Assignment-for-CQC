@@ -1,8 +1,10 @@
+using Allure.NUnit;
 using SeniorCQCAssignment.Framework.HTTP;
 using SeniorCQCAssignment.Tests.Constants;
 
 namespace SeniorCQCAssignment.Tests.Unit;
 
+[AllureNUnit]
 public class JsonSchemaValidatorTests
 {
     private const string Schema = """

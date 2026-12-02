@@ -1,8 +1,10 @@
+using Allure.NUnit;
 using SeniorCQCAssignment.Automation.TestData;
 using SeniorCQCAssignment.Tests.Constants;
 
 namespace SeniorCQCAssignment.Tests.Unit;
 
+[AllureNUnit]
 public class UserFactoryTests
 {
     [Test]
